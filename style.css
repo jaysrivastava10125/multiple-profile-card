@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+    color: aquamarine;
+
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
+#card{
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:350px;
+    width:300px;
+    background-color: rebeccapurple;
+    margin:10px;
+    border: 3px solid black;
+}
+#card img{
+    padding-top:10px ;
+    height:150px;
+    border-radius: 30px;
+}
+#card h1{
+    color: crimson;
+    font-style: bold;
+}
+#card h4{
+    color: navy;
+}
+#card p{
+    padding: 20px 10px ;
+    color: black;
+    align-items: center;
+}
